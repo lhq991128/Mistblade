@@ -117,3 +117,88 @@ dialog{font-size:12px}.choices .card{--size:28dvh}
  .mods{top:100%;font-size:.7em}
  #mana .orb{width:9.5vw;font-size:2.56vw}
 }
+
+
+/* Hero select cards */
+.hero-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.35em;margin:1.3em 0 .7em}
+.hero-card{display:flex;flex-direction:column;align-items:center;text-align:left;background:radial-gradient(ellipse at top,#193840,#09161f 70%);border:1.5px solid #b9935b88;border-radius:8px;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s;padding:1em 1.15em 1.2em}
+.hero-card:hover{transform:translateY(-5px);border-color:#ffe09c;box-shadow:0 0 26px #f3c16544,0 12px 28px #000b}
+.hero-card.summoner:hover{border-color:#7effd4;box-shadow:0 0 26px #52ffd044,0 12px 28px #000b}
+.hero-art{width:100%;height:min(24dvh,210px);display:grid;place-items:center;position:relative}
+.hero-art img{max-width:94%;max-height:100%;object-fit:contain;filter:drop-shadow(0 8px 14px #000b);transition:transform .25s}
+.hero-card:hover .hero-art img{transform:scale(1.06)}
+.hero-info{width:100%;border-top:1px solid #d4af7044;padding-top:.75em;margin-top:.35em}
+.htag{display:inline-block;font:700 .78em var(--body);color:#ffcf80;background:#1e353d;border:1px solid #cfa66866;padding:.12em .55em;border-radius:10px;margin-bottom:.25em}
+.hero-card.summoner .htag{color:#80ffda;border-color:#5ce8be66}
+.hero-info h2{margin:.1em 0 .35em;font:900 1.65em var(--brush);color:var(--ivory);letter-spacing:.08em}
+.hstats{display:flex;gap:1em;color:var(--gold);font:bold .94em Georgia,var(--body);margin-bottom:.45em}
+.hstats span{display:flex;align-items:center;gap:.25em}
+.hero-info p{margin:0;font-size:.9em;line-height:1.55;color:#d6d4cc}
+
+/* Opening blessing tag & roll button */
+.btag{font:700 .66em var(--body);font-style:normal;color:#9ef5e2;background:#102b30;border:1px solid #59c9b266;padding:.1em .45em;border-radius:8px;margin-left:.45em;vertical-align:middle}
+.roll-btn{display:inline-flex;align-items:center;gap:.38em;color:#8cf7e0;border-bottom-color:#68e0c788}
+.roll-btn:hover{color:#c9fff3}
+.relic-line div{display:flex;flex-direction:column;gap:.12em}
+.relic-line small{color:#cfd8d6;font-size:.88em}
+.aug-line.gold{border-color:#e5b25488;background:#1f190c99}
+.aug-line.prismatic{border-color:#c88cffaa;background:linear-gradient(120deg,#1d102a99,#0d252b99)}
+.hex-note{color:#ffe082;font-weight:bold}
+
+/* Hextech Augments 3-choice */
+.hex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25em;margin:1.35em 0 .7em}
+.hex-slot{display:flex;flex-direction:column;align-items:center;gap:.6em}
+.hex-card{position:relative;width:100%;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.65em;padding:1.4em 1.05em;border-radius:10px;border:2px solid #9ab0c7;background:radial-gradient(ellipse at top,#223446,#0a1520 72%);box-shadow:0 8px 24px #000b,inset 0 0 24px #9bb8d622;transition:transform .2s,box-shadow .2s,filter .2s;text-align:center}
+.hex-card:hover{transform:translateY(-6px) scale(1.02);filter:brightness(1.12)}
+.hex-card.silver{border-color:#b8cbe0;box-shadow:0 0 18px #9bb8d644,inset 0 0 24px #c7dcf222}
+.hex-card.gold{border-color:#f2be5c;background:radial-gradient(ellipse at top,#3d2b0e,#12100a 72%);box-shadow:0 0 22px #f2b74955,inset 0 0 26px #ffd47028}
+.hex-card.prismatic{border-color:#d89cff;background:radial-gradient(ellipse at top,#311847,#0d1d29 55%,#140d21 100%);box-shadow:0 0 26px #c67dff77,0 0 12px #66f0ff44,inset 0 0 28px #ff9be528}
+.hex-badge{font:700 .76em var(--body);letter-spacing:.14em;padding:.16em .7em;border-radius:12px;border:1px solid currentColor}
+.hex-card.silver .hex-badge{color:#d7e7f8}
+.hex-card.gold .hex-badge{color:#ffe08c}
+.hex-card.prismatic .hex-badge{color:#f5c7ff;background:linear-gradient(90deg,#ff8ae233,#7ef6ff33,#ffe98533)}
+.hex-emblem{display:grid;place-items:center;width:3.2em;height:3.2em;border-radius:50%;background:#07121a99;border:1px solid currentColor}
+.hex-emblem svg{width:1.7em;height:1.7em}
+.hex-card.silver .hex-emblem{color:#c9dcf0}
+.hex-card.gold .hex-emblem{color:#ffd066}
+.hex-card.prismatic .hex-emblem{color:#8cf7ff;animation:prismSpin 5s linear infinite}
+.hex-card strong{font:900 1.48em var(--brush);color:#fff5dc;letter-spacing:.06em}
+.hex-card small{font-size:.9em;line-height:1.55;color:#e0dfd8}
+.hex-reroll{display:inline-flex;align-items:center;gap:.35em;padding:.38em .95em;border-radius:16px;border:1px solid #96b8c477;background:#0b1e26cc;color:#c9f5ee;font-size:.86em;transition:background .15s,border-color .15s}
+.hex-reroll:not(:disabled):hover{background:#163945;border-color:#80ffea;color:#fff}
+.hex-reroll svg{width:1.05em;height:1.05em}
+
+/* Branching Route Map */
+.map-wrap{position:relative;width:min(600px,100%);height:min(54dvh,470px);margin:.75em auto .5em;background:radial-gradient(ellipse at 50% 10%,#1b363e88,#07131bcc 65%,#050d13e6);border:1px solid #b5905a66;border-radius:8px;overflow:hidden;box-shadow:inset 0 0 36px #0009}
+.map-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.edge{fill:none;stroke:#7e6b4c55;stroke-width:3;stroke-dasharray:6 6;stroke-linecap:round}
+.edge.done{stroke:#d8b36d;stroke-dasharray:none;stroke-width:3.5}
+.edge.next{stroke:#7effe0;stroke-dasharray:8 6;stroke-width:4;animation:aimDash .8s linear infinite;filter:drop-shadow(0 0 6px #4dffda)}
+.mnode{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:.18em;z-index:2;color:#e6d8be;transition:transform .16s}
+.ndisc{display:grid;place-items:center;width:2.55em;height:2.55em;border-radius:50%;background:#0e212b;border:2px solid #967b52;box-shadow:0 3px 10px #000a;transition:all .18s}
+.ndisc svg{width:1.25em;height:1.25em}
+.mnode.boss .ndisc{width:3.25em;height:3.25em;border-color:#ff6a45;background:radial-gradient(circle,#4a1214,#1a0709);color:#ffd08a;box-shadow:0 0 18px #ff3b1f77}
+.mnode.elite .ndisc{width:2.85em;height:2.85em;border-color:#f2b24c;background:radial-gradient(circle,#33210b,#120d07);color:#ffe08a}
+.mnode.hex .ndisc{border-color:#c98cff;color:#9cf7ff;background:radial-gradient(circle,#26133a,#0d1b26)}
+.mnode.rest .ndisc{color:#ff9d5c;border-color:#c97842}
+.mnode.shop .ndisc{color:#ffd873;border-color:#bfa04e}
+.mnode.event .ndisc{color:#8be8ff;border-color:#5ba5b8}
+.mnode.visited .ndisc{background:#182b27;border-color:#d8b36d;color:#d8b36d;opacity:.85}
+.mnode.current .ndisc{box-shadow:0 0 0 3px #ffe299,0 0 16px #ffb84d;opacity:1}
+.mnode.reachable{cursor:pointer;z-index:4}
+.mnode.reachable .ndisc{border-color:#80ffe0;box-shadow:0 0 0 3px #80ffe055,0 0 18px #4dffdaaa;animation:nodePulse 1.6s ease-in-out infinite}
+.mnode.reachable:hover{transform:translate(-50%,-50%) scale(1.16)}
+.mnode.locked{opacity:.42}
+.nlabel{font:700 .72em/1.1 var(--brush);color:#f2e5cb;text-shadow:0 1px 3px #000;white-space:nowrap}
+.ntag{position:absolute;top:-1.1em;font:900 .56em/1 Georgia,var(--body);font-style:normal;background:#b92420;color:#fff0cc;padding:.14em .42em;border-radius:4px;border:1px solid #ffbe73;letter-spacing:.06em}
+.mnode.elite .ntag{background:#7d4c10}
+@keyframes nodePulse{50%{box-shadow:0 0 0 6px #80ffe022,0 0 24px #4dffda}}
+.map-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:.55em 1.1em;font-size:.8em;color:#c9d2ce;margin:.4em 0 .2em}
+.map-legend span{display:inline-flex;align-items:center;gap:.25em}
+.map-legend svg{width:1.05em;height:1.05em;color:var(--gold)}
+
+@media(max-width:720px){
+ .hero-grid,.hex-grid{grid-template-columns:1fr}
+ .hex-card{min-height:auto;padding:1em}
+ .map-wrap{height:min(52dvh,420px)}
+}

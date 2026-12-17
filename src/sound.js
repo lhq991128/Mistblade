@@ -181,6 +181,10 @@
         [220,174.61,146.83,73.42].forEach((f,i) => pluck(t+i*.35,f,.117)); break;
       case 'reward': ring(t,880,.066); ring(t+.095,1174.66,.055); break;
       case 'event': ring(t,293.66,.1); rush(t,550,2350,.79,.11,.19); break;
+      case 'summon': rush(t,900,3600,.26,.16,.04); ring(t,659.25,.075); ring(t+.06,987.77,.055); break;
+      case 'hex': [392,587.33,783.99,1174.66].forEach((f,i)=>ring(t+i*.065,f,.058)); break;
+      case 'roll': rush(t,1800,600,.14,.1,.01); tone(t,520,.11,.06,780); break;
+      case 'boss': tone(t,110,.85,.28,55,0,'triangle'); rush(t,200,1200,.7,.2,.15); ring(t+.1,220,.08); break;
     }
   }
   window.Snd = {enable, play};

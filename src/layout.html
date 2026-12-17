@@ -12,7 +12,7 @@
 <header>
 <div class="tools left">
 <div class="brand">雾隐刀谭<i>月<br>影</i></div>
-<span class="sep"></span><button data-a="wealth" id="gold"></button><button data-a="deck" id="deck"></button><button id="relics" data-a="wealth"></button>
+<span class="sep"></span><button data-a="wealth" id="gold"></button><button data-a="deck" id="deck"></button><button id="relics" data-a="wealth"></button><button id="augments" data-a="wealth"></button>
 </div>
 <button id="road" data-a="map"></button>
 <div class="tools right">
@@ -23,11 +23,13 @@
 </div>
 </header>
 <section id="scene" aria-label="战斗">
-<div class="actor hero"><div class="shade"></div><img alt="狐面刀客" draggable="false"></div>
-<div class="actor foe"><div class="shade"></div><img alt="" draggable="false"></div>
+<div class="actor hero"><div class="shade"></div><div class="aura"></div><img alt="狐面刀客" draggable="false"></div>
+<div id="summons" aria-label="式神"></div>
+<div class="actor foe"><div class="shade"></div><div class="aura"></div><img alt="" draggable="false"></div>
 <button id="intent" data-a="inspect"></button>
 <button class="health hero" data-a="inspect"></button>
 <button class="health foe" data-a="inspect"></button>
+<div id="boss-banner" aria-hidden="true"></div>
 </section>
 <section id="control" aria-label="回合操作">
 <div id="mana"><div class="orb"></div><span>能量</span></div>
@@ -35,6 +37,23 @@
 </section>
 <button id="draw" class="pile" data-a="draw"></button><button id="discard" class="pile" data-a="discard"></button>
 <section id="hand" aria-label="手牌"></section>
+<svg id="drag-layer" aria-hidden="true">
+  <defs>
+    <filter id="aim-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path id="aim-path-bg" d=""/>
+  <path id="aim-path" d=""/>
+  <polygon id="aim-head" points="0,-13 24,0 0,13 6,0"/>
+  <g id="aim-reticle">
+    <circle r="38" class="r-outer"/>
+    <circle r="24" class="r-inner"/>
+    <path d="M-48,0 H-28 M28,0 H48 M0,-48 V-28 M0,28 V48" class="r-cross"/>
+  </g>
+</svg>
+<div id="play-hint" aria-hidden="true">松手释放</div>
 <div id="fx"></div><div id="notice" role="status"></div>
 <dialog id="overlay" aria-labelledby="heading"></dialog>
 </main>
