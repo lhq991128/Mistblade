@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>雾隐刀谭 · 月下七关</title>
+<meta name="theme-color" content="#08171e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f0dcc3' d='M2 2L12 8H20L30 2L28 20L16 31L4 20Z'/%3E%3Cpath fill='%23b43321' d='M5 11L14 17L9 17ZM27 11L18 17L23 17Z'/%3E%3C/svg%3E">
+<style>/* STYLE */</style></head>
+<body>
+<main id="game">
+<div id="forest"></div><div class="veil"></div><div id="dust"></div>
+<header>
+<div class="tools left">
+<div class="brand">雾隐刀谭<i>月<br>影</i></div>
+<span class="sep"></span><button data-a="wealth" id="gold"></button><button data-a="deck" id="deck"></button><button id="relics" data-a="wealth"></button>
+</div>
+<button id="road" data-a="map"></button>
+<div class="tools right">
+<button data-a="log" title="战斗记录" aria-label="战斗记录"></button>
+<button data-a="sound"></button>
+<button data-a="help" title="玩法说明" aria-label="玩法说明"></button>
+<button data-a="options" title="设置" aria-label="设置"></button>
+</div>
+</header>
+<section id="scene" aria-label="战斗">
+<div class="actor hero"><div class="shade"></div><img alt="狐面刀客" draggable="false"></div>
+<div class="actor foe"><div class="shade"></div><img alt="" draggable="false"></div>
+<button id="intent" data-a="inspect"></button>
+<button class="health hero" data-a="inspect"></button>
+<button class="health foe" data-a="inspect"></button>
+</section>
+<section id="control" aria-label="回合操作">
+<div id="mana"><div class="orb"></div><span>能量</span></div>
+<div id="finish"><div id="turn"></div><button data-a="end">结束回合</button></div>
+</section>
+<button id="draw" class="pile" data-a="draw"></button><button id="discard" class="pile" data-a="discard"></button>
+<section id="hand" aria-label="手牌"></section>
+<div id="fx"></div><div id="notice" role="status"></div>
+<dialog id="overlay" aria-labelledby="heading"></dialog>
+</main>
+<script>/* CODE */</script></body></html>
